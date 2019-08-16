@@ -2,6 +2,9 @@ Welcome to the zyxw wiki!
 
 Notable Updates made on the 4353.info branch:
 
+8-17-19
+Added the ability for the script 'sslinfo.zyx' to identify if OpenSSL or NMAP is available on the server, and the ability to adapt and utilize whichever is available on the server. (The script is will always go for NMAP case the 2 of them are on the server. )
+
 7-26-19
 SSL check tool should be able to identify if the SSL certificate found is Self-Signed.
 
