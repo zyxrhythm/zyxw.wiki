@@ -2,6 +2,13 @@ Welcome to the zyxw wiki!
 
 Notable Updates made on the 4353.info branch:
 
+8-29-19
+The script dip.zyx should now be able to identify and flag MX records whose hostname is/are pointed to a/multiple CNAME records. 
+
+Improved sslinfo.zyx results page, the script should now be able to identify if the target host was to give a cert but the cert given was for another domain / host name.
+
+Removed the Optional port box  on whois.zyx for stability purposes, and most of the whois servers simply configured to listen at port 43 anyway.
+
 8-17-19
 Added the ability for the script 'sslinfo.zyx' to identify if OpenSSL or NMAP is available on the server, and the ability to adapt and utilize whichever is available on the server. (The script is will always go for NMAP case the 2 of them are on the server. )
 
