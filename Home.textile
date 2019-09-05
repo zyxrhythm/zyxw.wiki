@@ -2,6 +2,10 @@ Welcome to the zyxw wiki!
 
 Notable Updates made on the 4353.info branch:
 
+9-05-19
+
+dip.zyx should now be able to identify misconfigured MX records (MX records that was pointed to CNAMEs and A record, or pointed to just CNAME, or nothing at all).
+
 8-29-19
 The script dip.zyx should now be able to identify and flag MX records whose hostname is/are pointed to a/multiple CNAME records. 
 
