@@ -1,27 +1,4 @@
-Welcome to the zyxw wiki!
+Feb 28 2020.
+Cleared commit history, because some of the commits made contains sensitive data which were unintentionally placed.
 
-Some of the notable updates made on the 4353.info branch:
-
-
-9-05-19
-
-dip.zyx should now be able to identify misconfigured MX records (MX records that was pointed to CNAMEs and A record, or pointed to just CNAME, or nothing at all ... etc).
-
-8-29-19
-The script dip.zyx should now be able to identify and flag MX records whose hostname is/are pointed to a/multiple CNAME records. 
-
-Improved sslinfo.zyx results page, the script should now be able to identify if the target host was to give a cert but the cert given was for another domain / host name.
-
-Removed the Optional port box  on whois.zyx for stability purposes, and most of the whois servers simply configured to listen at port 43 anyway.
-
-8-17-19
-Added the ability for the script 'sslinfo.zyx' to identify if OpenSSL or NMAP is available on the server, and the ability to adapt and utilize whichever is available on the server. (The script is will always go for NMAP case the 2 of them are on the server. )
-
-7-26-19
-SSL check tool should be able to identify if the SSL certificate found is Self-Signed.
-
-07-24-19
-Added and option for the special tool (dip.zyx)  to skip the 'authoritative name server check' ( that checks if the authoritative name servers under a domain resolves to an IP address and if they can reply to dig queries ) - by default the tool should check them which causes a lot of delay if one or all name servers does not resolve to an IP address of cannot respond to dig queries, the toll will still do the check unless the "Skip NS Check" radio button is ticked.
-
-07-24-19
-Updated whois.conf file - changed .cam whois server to whois.nic.cam
+All update logs on the wiki are also removed.
