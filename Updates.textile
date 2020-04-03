@@ -1,4 +1,3 @@
 Feb 28 2020.
-Cleared commit history, because some of the commits made contains sensitive data which were unintentionally placed.
 
-All update logs on the wiki are also removed.
+Cleared commit history, because some of the commits made contains sensitive data which were unintentionally placed.
